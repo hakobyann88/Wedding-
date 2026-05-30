@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <title>Ադմին Պանել - Հյուրերի Ցուցակ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+        /* Լրացուցիչ պարզ ոճեր աղյուսակի համար */
+        table { width: 80%; margin: 20px auto; border-collapse: collapse; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        .total-box { font-size: 20px; font-weight: bold; margin: 20px; color: #d9534f; }
+    </style>
+</head>
+<body>
+
+    <h1>Հարսանիքի Հյուրերի Ցուցակ</h1>
+    
+    <div class="total-box">
+        Ընդհանուր հյուրերի քանակը: <span id="totalGuests">0</span> հոգի
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Անուն</th>
+                <th>Քանակ (Հոգի)</th>
+                <th>Գրանցման Ժամը</th>
+            </tr>
+        </thead>
+        <tbody id="guestsTableBody">
+            </tbody>
+    </table>
+
+    <script src="admin.js"></script>
+</body>
+</html>
